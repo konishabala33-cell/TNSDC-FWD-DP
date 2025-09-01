@@ -1,0 +1,133 @@
+body {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  background: #111;
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+}
+
+.phone-frame {
+
+  width: 350px;
+
+  height: 600px;
+
+  background: #000;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  display: flex;
+
+  flex-direction: column;
+
+  color: white;
+
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+
+}
+
+.title {
+
+  text-align: center;
+
+  padding: 10px;
+
+  font-size: 20px;
+
+  background: #000;
+
+  border-bottom: 1px solid #333;
+
+}
+
+.image-container {
+
+  flex: 1;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: white;
+
+}
+
+.image-container img {
+
+  max-width: 100%;
+
+  max-height: 100%;
+
+  object-fit: contain;
+
+}
+
+.sticker-panel {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  padding: 10px;
+
+  background: #111;
+
+}
+
+.sticker {
+
+  font-size: 28px;
+
+  margin: 8px;
+
+  cursor: pointer;
+
+  transition: transform 0.2s;
+
+}
+
+.sticker:hover {
+
+  transform: scale(1.2);
+
+}
+
+.controls {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 10px;
+
+}
+
+.controls button {
+
+  background: none;
+
+  border: none;
+
+  font-size: 24px;
+
+  cursor: pointer;
+
+  color: white;
+
+}
